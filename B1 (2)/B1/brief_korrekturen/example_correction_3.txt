@@ -1,0 +1,30 @@
+BRIEF KORREKTUR BEISPIEL 3
+============================
+
+ORIGINAL STUDENT TEXT:
+Liebe Familie,
+ich bin in Amerika und es ist sehr schön hier. Ich lerne Englisch jeden Tag. Die Schule ist sehr gut und die Lehrer sind nett. Ich habe viele neue Freunde gefunden. Das Wetter ist warm und sonnig. Ich vermisse euch alle sehr.
+Bis bald,
+Lisa
+
+TEMPLATE BRIEF:
+Auslandsbesuch
+
+KORREKTUR:
+Liebe Familie,
+ich bin in Amerika und es ist sehr schön hier. Ich lerne jeden Tag Englisch. Die Schule ist sehr gut und die Lehrer sind nett. Ich habe viele neue Freunde gefunden. Das Wetter ist warm und sonnig. Ich vermisse euch alle sehr.
+Bis bald,
+Lisa
+
+BEWERTUNG:
+Inhalt: 7/10 - Grundlegende Informationen vorhanden, aber könnte detaillierter sein
+Stil: 5/10 - Viele einfache Sätze, wenig Variation
+Grammatik: 9/10 - Sehr wenige Fehler, nur eine kleine Wortstellung
+Wortschatz: 7/10 - Grundwortschatz, könnte abwechslungsreicher sein
+Gesamtnote: 28/40 - BESTANDEN
+
+SPEZIFISCHE FEHLER:
+- "Ich lerne Englisch jeden Tag" → "Ich lerne jeden Tag Englisch" (Wortstellung)
+
+KRITIK UND VERBESSERUNGSVORSCHLÄGE:
+Der Brief ist grammatisch sehr gut, aber der Stil könnte durch mehr Konjunktionen und komplexere Sätze verbessert werden. Der Inhalt ist grundlegend, aber könnte mehr Details über die Erfahrungen enthalten. Der Wortschatz ist angemessen für B1-Niveau.

@@ -1,0 +1,164 @@
+Array
+(
+    [result] => Array
+        (
+            [student_text] => Liebe Daniela,
+
+Danke für dein Brief. Ich bin froh für dein schreiben. Ich habe viele brüder und zwei schwestern. Wir wohnen zusammen mit mama und papa und oma. Haus ist manchmal laut, aber ist gut.
+
+Ich gehe jeden Tag Schule. Am morgen ich stehe auf und ich esse brot. Dann fahre mit bus zur Schule. Schule ist ok, aber Mathe ist schwer. Freizeit ich spiele Fußball mit freunde oder höre musik. Ich gehe manchmal park oder ich mache nix.
+
+Ich hoffe, du bist gut. Ich schreibe bald wieder.
+
+Tschüs
+dein Freund
+            [original_letter_key] => Alltag_Brief
+            [data] => Array
+                (
+                    [candidates] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [content] => Array
+                                        (
+                                            [parts] => Array
+                                                (
+                                                    [0] => Array
+                                                        (
+                                                            [text] => ```json
+{
+  "template_letter": "Liebe(r) ...,\r\n\r\nüber deinen Brief habe ich mich sehr gefreut. Ich finde es sehr interessant, was du von deiner Familie erzählst. Weißt du, ich habe nämlich keine Geschwister wie du. Darum kann ich mir gar nicht vorstellen, wie es ist, wenn so viele Leute in einem Haus wohnen. Aber ich glaube, es würde mir schon gefallen.\r\n\r\nDu erzählst gar nicht, was du sonst so den ganzen Tag machst. Schreib mir doch bitte im nächsten Brief darüber, wie dein Alltag aussieht und was du in deiner Freizeit machst.\r\n\r\nViele Grüße an deine Familie  \r\ndeine Daniela\r\n\r\n---\r\n\r\n✍️ Antworten Sie Ihrer Brieffreundin. Schreiben Sie in Ihrem Brief etwas zu allen vier Punkten unten.  \r\nBevor Sie den Brief schreiben, überlegen Sie sich die passende Reihenfolge der Punkte, eine passende Einleitung und einen passenden Schluss. Vergessen Sie auch nicht Datum und Anrede.\r\n\r\n1. Was Sie jeden Tag machen müssen.  \r\n2. Wann und wie Sie den Tag beginnen.  \r\n3. Wie Sie normalerweise Ihr Wochenende verbringen.  \r\n4. Wie Sie den Abend verbringen.\r\n\r\nSchreiben Sie eine E-Mail (circa 80 Wörter).\r\nSchreiben Sie etwas zu allen drei Punkten.\r\nAchten Sie auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Inhaltspunkte, Schluss).",
+  "word_count": 86,
+  "corrected_text": "Liebe Daniela,\n\ndanke für deinen Brief. Ich bin froh über dein Schreiben. Ich habe viele Brüder und zwei Schwestern. Wir wohnen zusammen mit Mama, Papa und Oma. Das Haus ist manchmal laut, aber es ist gut.\n\nIch gehe jeden Tag in die Schule. Am Morgen stehe ich auf und esse Brot. Dann fahre ich mit dem Bus zur Schule. Die Schule ist okay, aber Mathe ist schwer. In der Freizeit spiele ich Fußball mit Freunden oder höre Musik. Ich gehe manchmal in den Park oder ich mache nichts.\n\nIch hoffe, es geht dir gut. Ich schreibe bald wieder.\n\nViele Grüße\ndein Freund",
+  "comments": [
+    {
+      "original": "Danke für dein Brief.",
+      "corrected": "Danke für deinen Brief.",
+      "comment": "Der Artikel muss dekliniert werden: 'deinen' statt 'dein'."
+    },
+    {
+      "original": "Ich bin froh für dein schreiben.",
+      "corrected": "Ich bin froh über dein Schreiben.",
+      "comment": "Die Präposition muss 'über' sein, und 'Schreiben' wird großgeschrieben."
+    },
+    {
+      "original": "Ich habe viele brüder und zwei schwestern.",
+      "corrected": "Ich habe viele Brüder und zwei Schwestern.",
+      "comment": "Substantive werden großgeschrieben."
+    },
+    {
+      "original": "Wir wohnen zusammen mit mama und papa und oma.",
+      "corrected": "Wir wohnen zusammen mit Mama, Papa und Oma.",
+      "comment": "Namen und Anreden werden großgeschrieben."
+    },
+    {
+      "original": "Haus ist manchmal laut, aber ist gut.",
+      "corrected": "Das Haus ist manchmal laut, aber es ist gut.",
+      "comment": "Das Subjekt und das Pronomen 'es' wurden hinzugefügt."
+    },
+    {
+      "original": "Am morgen ich stehe auf und ich esse brot.",
+      "corrected": "Am Morgen stehe ich auf und esse Brot.",
+      "comment": "Die Wortstellung war falsch."
+    },
+    {
+      "original": "Dann fahre mit bus zur Schule.",
+      "corrected": "Dann fahre ich mit dem Bus zur Schule.",
+      "comment": "Das Subjekt und der Artikel wurden hinzugefügt."
+    },
+    {
+      "original": "Freizeit ich spiele Fußball mit freunde oder höre musik.",
+      "corrected": "In der Freizeit spiele ich Fußball mit Freunden oder höre Musik.",
+      "comment": "Eine Präposition wurde hinzugefügt, und Substantive wurden großgeschrieben."
+    },
+    {
+      "original": "Ich gehe manchmal park oder ich mache nix.",
+      "corrected": "Ich gehe manchmal in den Park oder ich mache nichts.",
+      "comment": "Eine Präposition wurde hinzugefügt."
+    },
+    {
+      "original": "Ich hoffe, du bist gut.",
+      "corrected": "Ich hoffe, es geht dir gut.",
+      "comment": "Korrekte Formulierung für 'I hope you are well'."
+    },
+    {
+      "original": "Tschüs",
+      "corrected": "Viele Grüße",
+      "comment": "'Tschüs' ist informell; 'Viele Grüße' ist passender."
+    }
+  ],
+  "error_counts": {
+    "spelling": 7
+  },
+  "grades": {
+    "Grammatik": 4,
+    "Wortschatz": 6,
+    "Stil": 5,
+    "Inhalt": 7,
+    "Gesamtnote": 22
+  },
+  "overall_evaluation_text": "## Bewertung des Studententextes\n\n### Inhalt (7/10)\nDer Inhalt ist ausreichend. Der Schüler beantwortet die meisten Fragen, indem er seinen Alltag beschreibt, wie er den Tag beginnt und was er in seiner Freizeit macht. Allerdings wird das Wochenende nicht spezifisch beschrieben. Beispiel: \"Freizeit ich spiele Fußball mit freunde oder höre musik.\" Das ist nicht sehr detailliert.\n\n### Stil (5/10)\nDer Stil ist einfach. Viele Sätze sind kurz und einfach aufgebaut. Es fehlen komplexere Satzstrukturen und Bindewörter. Es gibt kaum Verwendung von Konjunktionen, Passiv oder Präteritum, was den Text sehr elementar wirken lässt. Zum Beispiel: \"Haus ist manchmal laut, aber ist gut.\" Die Sätze sind meist sehr direkt und ohne viel Ausschmückung.\n\n### Grammatik (4/10)\nDie Grammatik weist einige Fehler auf, die jedoch das Verständnis nicht wesentlich beeinträchtigen. Es gibt Probleme mit der Deklination von Artikeln (z.B. \"Danke für dein Brief\" statt \"deinen Brief\"), falsche Präpositionen (z.B. \"Ich bin froh für dein schreiben.\" statt \"über dein Schreiben.\") und Schwierigkeiten mit der Wortstellung (z.B. \"Am morgen ich stehe auf\" statt \"Am Morgen stehe ich auf\"). Auch die Groß- und Kleinschreibung ist nicht immer korrekt.\n\n### Wortschatz (6/10)\nDer Wortschatz ist relativ einfach und begrenzt. Es werden einfache Wörter verwendet, und es gibt wenig Variation. Es gibt keine auffälligen Wiederholungen, aber auch keine Verwendung von besonders anspruchsvollem Vokabular. Der Schüler verwendet alltagsnahe Ausdrücke, was für das B1-Niveau angemessen ist.\n\n### Gesamtnote (22/40)\nNICHT BESTANDEN. Insgesamt ist der Text ausreichend, um die grundlegenden Anforderungen zu erfüllen, jedoch gibt es deutliche Schwächen in Grammatik und Stil. Der Wortschatz ist angemessen, aber der Text wirkt insgesamt sehr einfach und fehlerhaft. Daher ist die Note leider \"NICHT BESTANDEN\". Der Fokus sollte auf der Verbesserung der Grammatik und dem Ausbau des Satzbaus liegen."
+}
+```
+                                                        )
+
+                                                )
+
+                                            [role] => model
+                                        )
+
+                                    [finishReason] => STOP
+                                    [citationMetadata] => Array
+                                        (
+                                            [citationSources] => Array
+                                                (
+                                                    [0] => Array
+                                                        (
+                                                            [startIndex] => 54
+                                                            [endIndex] => 310
+                                                            [uri] => https://de.scribd.com/document/639982964/B1-TELC-schreiben-16-Losungen
+                                                        )
+
+                                                )
+
+                                        )
+
+                                    [avgLogprobs] => -0.12861631473381
+                                )
+
+                        )
+
+                    [usageMetadata] => Array
+                        (
+                            [promptTokenCount] => 2913
+                            [candidatesTokenCount] => 1670
+                            [totalTokenCount] => 4583
+                            [promptTokensDetails] => Array
+                                (
+                                    [0] => Array
+                                        (
+                                            [modality] => TEXT
+                                            [tokenCount] => 2913
+                                        )
+
+                                )
+
+                            [candidatesTokensDetails] => Array
+                                (
+                                    [0] => Array
+                                        (
+                                            [modality] => TEXT
+                                            [tokenCount] => 1670
+                                        )
+
+                                )
+
+                        )
+
+                    [modelVersion] => gemini-2.0-flash
+                    [responseId] => 7oxzaMDCDvqCqsMP3pvokQk
+                )
+
+        )
+
+)

@@ -1,0 +1,31 @@
+BRIEF KORREKTUR BEISPIEL 2
+============================
+
+ORIGINAL STUDENT TEXT:
+Hallo Peter,
+wie geht es dir? Ich bin sehr traurig, weil mein Opa ist gestorben. Er war sehr alt und krank. Die Beerdigung ist am Freitag um 14 Uhr in der Kirche. Ich möchte, dass du kommst mit mir. Es wird sehr traurig sein aber ich brauche deine Unterstützung.
+Liebe Grüße,
+Sarah
+
+TEMPLATE BRIEF:
+Todesanzeige
+
+KORREKTUR:
+Hallo Peter,
+wie geht es dir? Ich bin sehr traurig, weil mein Opa gestorben ist. Er war sehr alt und krank. Die Beerdigung ist am Freitag um 14 Uhr in der Kirche. Ich möchte, dass du mit mir kommst. Es wird sehr traurig sein, aber ich brauche deine Unterstützung.
+Liebe Grüße,
+Sarah
+
+BEWERTUNG:
+Inhalt: 9/10 - Sehr angemessener Inhalt für eine Todesanzeige, alle wichtigen Informationen
+Stil: 7/10 - Gute Verwendung von "weil" und "aber", angemessener Ton
+Grammatik: 8/10 - Nur wenige Fehler, hauptsächlich Wortstellung
+Wortschatz: 8/10 - Angemessener und einfühlsamer Wortschatz
+Gesamtnote: 32/40 - BESTANDEN
+
+SPEZIFISCHE FEHLER:
+- "weil mein Opa ist gestorben" → "weil mein Opa gestorben ist" (Wortstellung nach "weil")
+- "dass du kommst mit mir" → "dass du mit mir kommst" (Wortstellung)
+
+KRITIK UND VERBESSERUNGSVORSCHLÄGE:
+Der Brief zeigt ein gutes Verständnis für die Situation und verwendet angemessene Sprache. Die Grammatikfehler sind minimal und betreffen hauptsächlich die Wortstellung in Nebensätzen. Der Ton ist respektvoll und einfühlsam, was für eine Todesanzeige sehr wichtig ist.

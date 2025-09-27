@@ -1,0 +1,33 @@
+BRIEF KORREKTUR BEISPIEL 1
+============================
+
+ORIGINAL STUDENT TEXT:
+Liebe Maria,
+ich hoffe, dass es dir gut geht. Ich schreibe dir, weil ich möchte dich einladen zu meine Geburtstagsparty. Die Party ist am Samstag, den 15. März um 19 Uhr in mein Haus. Es wird sehr lustig sein! Wir werden tanzen und essen und trinken. Bitte komm zu meine Party!
+Viele Grüße,
+Anna
+
+TEMPLATE BRIEF:
+Einladung zum Geburtstag
+
+KORREKTUR:
+Liebe Maria,
+ich hoffe, dass es dir gut geht. Ich schreibe dir, weil ich dich zu meiner Geburtstagsparty einladen möchte. Die Party ist am Samstag, den 15. März um 19 Uhr in meinem Haus. Es wird sehr lustig sein! Wir werden tanzen, essen und trinken. Bitte komm zu meiner Party!
+Viele Grüße,
+Anna
+
+BEWERTUNG:
+Inhalt: 8/10 - Alle wichtigen Informationen sind vorhanden (Datum, Uhrzeit, Ort, Aktivitäten)
+Stil: 6/10 - Einfache Sätze, wenig Konjunktionen verwendet
+Grammatik: 7/10 - Einige Fehler bei Artikeln und Wortstellung
+Wortschatz: 8/10 - Angemessener Wortschatz für B1-Niveau
+Gesamtnote: 29/40 - BESTANDEN
+
+SPEZIFISCHE FEHLER:
+- "weil ich möchte dich einladen" → "weil ich dich einladen möchte" (Wortstellung)
+- "zu meine Geburtstagsparty" → "zu meiner Geburtstagsparty" (Artikel)
+- "in mein Haus" → "in meinem Haus" (Artikel)
+- "zu meine Party" → "zu meiner Party" (Artikel)
+
+KRITIK UND VERBESSERUNGSVORSCHLÄGE:
+Der Brief enthält alle notwendigen Informationen für eine Einladung. Die Grammatikfehler betreffen hauptsächlich die Artikelverwendung und Wortstellung, was typisch für B1-Lernende ist. Der Stil könnte durch mehr Konjunktionen verbessert werden (z.B. "und außerdem", "deshalb", "weil").

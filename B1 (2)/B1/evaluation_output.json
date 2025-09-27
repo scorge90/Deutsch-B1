@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "```json\n{\n  \"template_letter\": \"Liebe ____,\\r\\nwie geht es dir? Ich hoffe, dass alles gut bei dir ist.\\r\\nIch wollte dir schreiben, weil ich im Moment leider krank bin und ein paar Tage zu Hause bleiben muss. Es ist nichts Ernstes, aber ich brauche etwas Ruhe.\\r\\nTrotzdem wollte ich fragen, ob du vielleicht bald Lust hast, gemeinsam etwas zu unternehmen. Ich habe gehört, dass es in der Stadt eine schöne Fotoausstellung gibt. Das wäre bestimmt interessant! Ich weiß, dass du die Fotoausstellung besucht hast. Wie war die Fotoausstellung und was hast du alles gesehen?\\r\\nSobald ich mich besser fühle, könnten wir zusammen hingehen – was meinst du? \\r\\nKannst du noch einmal mit mir zur Fotoausstellung gehen?\\r\\nIch freue mich auf deine Antwort!\\r\\nLiebe Grüße\\r\\ndeine Mariana\\r\\n\\r\\n✍️ Antworten Sie Ihrer Brieffreundin. Schreiben Sie in Ihrem Brief etwas zu allen vier Punkten unten.  \\r\\nBevor Sie den Brief schreiben, überlegen Sie sich die passende Reihenfolge der Punkte, eine passende Einleitung und einen passenden Schluss. Vergessen Sie auch nicht Datum und Anrede.\\r\\n1.\\tSagen Sie, dass es Ihnen leid tut, dass Mariana krank ist\\r\\n2.\\tBeschreiben Sie die Fotoausstellung.\\r\\n3.\\tSagen Sie wie viele Menschen auf der Ausstellung waren.\\r\\n4.\\tSagen Sie Mariana, dass Ihr die Fotoausstellung gemeinsam besuchen könnt.\\r\\n\\r\\nSchreiben Sie eine E-Mail (circa 80 Wörter).\\r\\nSchreiben Sie etwas zu allen drei Punkten.\\r\\nAchten Sie auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Inhaltspunkte, Schluss)\",\n  \"word_count\": 55,\n  \"corrected_text\": \"Liebe Mariana,\\r\\nWie geht es dir? Geht es dir gut? Es tut mir leid, dass du krank bist.\\r\\nIch war auf der Fotoausstellung. Sie war sehr gut und es gab viele Menschen. Ich möchte sie mit dir besuchen, wenn du wieder gesund bist. Dann können wir gemeinsam zur Fotoausstellung gehen.\\r\\nIch werde dich anrufen.\\r\\nIch hoffe, wir sehen uns.\\r\\nLiebe Grüße,\\r\\nDein Denis.\",\n  \"comments\": [\n    {\n      \"original\": \"wie es dir geht? gut oder nicht?\",\n      \"corrected\": \"Wie geht es dir? Geht es dir gut?\",\n      \"comment\": \"Direkte Frageformulierung verbessert und wiederholt, um idiomatisch korrekt zu sein.\"\n    },\n    {\n      \"original\": \"Ich bin es leid, dass du bist krank.\",\n      \"corrected\": \"Es tut mir leid, dass du krank bist.\",\n      \"comment\": \"Falsche Redewendung korrigiert.\"\n    },\n    {\n      \"original\": \"Ichwar auf Fotoaustellung.\",\n      \"corrected\": \"Ich war auf der Fotoausstellung.\",\n      \"comment\": \"Rechtschreibung korrigiert und Artikel hinzugefügt.\"\n    },\n    {\n      \"original\": \"Es war sehr gut und es gabe viele Menschen.\",\n      \"corrected\": \"Sie war sehr gut und es gab viele Menschen.\",\n      \"comment\": \"\\\"Sie\\\" bezieht sich auf die Ausstellung, \\\"gabe\\\" korrigiert zu \\\"gab\\\".\"\n    },\n    {\n      \"original\": \"Ich will besuchen mit dir, wenn du gesunder sind, dann kann wir gehen zur Fotoaustelung gemeinsem.\",\n      \"corrected\": \"Ich möchte sie mit dir besuchen, wenn du wieder gesund bist. Dann können wir gemeinsam zur Fotoausstellung gehen.\",\n      \"comment\": \"Grammatik und Wortwahl verbessert, um den Satz verständlicher zu machen. 'Will' zu 'möchte', 'gesunder sind' zu 'wieder gesund bist', 'Fotoaustelung' zu 'Fotoausstellung', 'gemeinsem' zu 'gemeinsam'.\"\n    },\n    {\n      \"original\": \"Ich will anrufen dich.\",\n      \"corrected\": \"Ich werde dich anrufen.\",\n      \"comment\": \"Korrekte Futur-Form verwendet.\"\n    },\n    {\n      \"original\": \"Hofe wir sehen uns.\",\n      \"corrected\": \"Ich hoffe, wir sehen uns.\",\n      \"comment\": \"Rechtschreibung korrigiert und Subjekt ergänzt.\"\n    },\n    {\n      \"original\": \"Liebe Gruse,\",\n      \"corrected\": \"Liebe Grüße,\",\n      \"comment\": \"Rechtschreibung korrigiert.\"\n    }\n  ],\n  \"error_counts\": {\n    \"spelling\": 5\n  },\n  \"grades\": {\n    \"Grammatik\": 4,\n    \"Wortschatz\": 5,\n    \"Stil\": 4,\n    \"Inhalt\": 6,\n    \"Gesamtnote\": 19\n  },\n  \"overall_evaluation_text\": \"## Bewertung des Studententextes\\n\\n### Inhalt (6/10)\\nDer Inhalt ist teilweise relevant. Der Student erwähnt, dass er auf der Fotoausstellung war und dass viele Leute dort waren. Er sagt auch, dass er Mariana besuchen will, wenn sie gesund ist, und schlägt vor, die Ausstellung gemeinsam zu besuchen. Allerdings fehlen detailliertere Beschreibungen der Fotoausstellung selbst. Das Fehlen einer detaillierten Beschreibung der Ausstellung beeinträchtigt die Bewertung. Zum Beispiel, der Student sagt: \\\"Ich war auf der Fotoausstellung. Sie war sehr gut\\\".\\n\\n### Stil (4/10)\\nDer Stil ist einfach. Der Text besteht hauptsächlich aus kurzen, einfachen Sätzen. Es gibt wenige Versuche, komplexere Satzstrukturen zu verwenden. Der Satzbau ist sehr simpel gehalten. Der Gebrauch von Konjunktionen ist minimal. Zum Beispiel: \\\"Wie geht es dir? Geht es dir gut? Es tut mir leid, dass du krank bist.\\\"\\n\\n### Grammatik (4/10)\\nEs gibt einige grammatikalische Fehler, die das Verständnis beeinträchtigen. Es gibt Fehler in der Wortstellung und der Verwendung von Artikeln. Zum Beispiel: \\\"Ich bin es leid, dass du bist krank\\\" ist grammatikalisch falsch. Auch \\\"Ich will besuchen mit dir\\\" ist nicht korrekt; es sollte \\\"Ich möchte dich besuchen\\\" heißen. Die Fehlerquote ist hoch.\\n\\n### Wortschatz (5/10)\\nDer Wortschatz ist begrenzt und repetitiv. Es werden einfache Wörter verwendet, und es gibt wenig Variation. Der Student wiederholt das Wort \\\"Fotoausstellung\\\" mehrmals, ohne Synonyme zu verwenden. Das Vokabular ist für B1-Niveau schwach. \\n\\n### Gesamtnote (19/40)\\nDer Student hat **NICHT BESTANDEN**. Der Text weist erhebliche Schwächen in Grammatik, Stil und Wortschatz auf. Obwohl der Inhalt teilweise relevant ist, beeinträchtigen die sprachlichen Mängel das Verständnis erheblich. Es fehlen komplexere Satzstrukturen und ein vielfältigerer Wortschatz. Die grammatikalischen Fehler sind zahlreich und wirken sich negativ auf die Gesamtbewertung aus.\"\n}\n```"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "avgLogprobs": -0.11050672121799428
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 3119,
+    "candidatesTokenCount": 1561,
+    "totalTokenCount": 4680,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3119
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1561
+      }
+    ]
+  },
+  "modelVersion": "gemini-2.0-flash",
+  "responseId": "dCSGaM7jMoDL1PIPld-H-QQ"
+}
